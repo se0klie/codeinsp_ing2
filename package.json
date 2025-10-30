@@ -1,0 +1,27 @@
+{
+  "name": "codeinsp_ing2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/se0klie/codeinsp_ing2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/se0klie/codeinsp_ing2/issues"
+  },
+  "homepage": "https://github.com/se0klie/codeinsp_ing2#readme",
+  "devDependencies": {
+    "@eslint/js": "^9.38.0",
+    "eslint": "^9.38.0",
+    "eslint-plugin-sonarjs": "^3.0.5",
+    "globals": "^16.4.0"
+  }
+}
